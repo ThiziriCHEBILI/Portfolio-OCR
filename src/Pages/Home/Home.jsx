@@ -3,6 +3,7 @@ import Hero from "../../components/Hero/Hero";
 import About from "../../components/About/About";
 import Skills from "../../components/Skills/Skills";
 import Projects from "../../components/Projects/Projects";
+import Journey from "../../components/Journey/Journey";
 
 function Home() {
   const { data, error } = useFetch("/data/content.json");
@@ -25,6 +26,7 @@ function Home() {
         practices={data.practices}
       />
       <Projects intro={data.projectsIntro} projects={data.projects} />
+      <Journey intro={data.journeyIntro} journey={data.journey} />
     </main>
   );
 }
