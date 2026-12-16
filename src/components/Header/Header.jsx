@@ -1,6 +1,13 @@
+import { useState } from "react";
 import "./Header.scss";
 
 function Header() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  function closeMenu() {
+    setIsOpen(false);
+  }
+
   return (
     <header className="header">
       <a href="#hero" className="header__logo">
@@ -12,25 +19,50 @@ function Header() {
         />
       </a>
 
-      <nav className="header__nav" id="menu" aria-label="Navigation principale">
+      <button
+        className="header__menu-btn"
+        aria-expanded={isOpen}
+        aria-controls="menu"
+        aria-label="Menu"
+        onClick={() => setIsOpen(!isOpen)}
+      >
+        <i className="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav
+        className={isOpen ? "header__nav is-open" : "header__nav"}
+        id="menu"
+        aria-label="Navigation principale"
+      >
         <ul className="header__list">
           <li>
-            <a href="#about">À propos</a>
+            <a href="#about" onClick={closeMenu}>
+              À propos
+            </a>
           </li>
           <li>
-            <a href="#skills">Compétences</a>
+            <a href="#skills" onClick={closeMenu}>
+              Compétences
+            </a>
           </li>
           <li>
-            <a href="#projects">Projets</a>
+            <a href="#projects" onClick={closeMenu}>
+              Projets
+            </a>
           </li>
           <li>
-            <a href="#journey">Parcours</a>
+            <a href="#journey" onClick={closeMenu}>
+              Parcours
+            </a>
           </li>
           <li>
-            <a href="#contact">Contact</a>
+            <a href="#contact" onClick={closeMenu}>
+              Contact
+            </a>
           </li>
         </ul>
       </nav>
+      {isOpen && <div className="header__overlay" onClick={closeMenu}></div>}
     </header>
   );
 }

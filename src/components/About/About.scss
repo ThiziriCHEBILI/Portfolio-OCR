@@ -1,11 +1,19 @@
+@use "../../assets/styles/variables" as *;
+
 .about {
-  padding: 32px 96px;
   background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
+
+  @include section-padding;
 
   &__content {
     display: flex;
     align-items: center;
     gap: 64px;
+
+    @include mobile {
+      flex-direction: column;
+      gap: 32px;
+    }
   }
 
   &__photo img {

@@ -1,16 +1,14 @@
+@use "../../assets/styles/variables" as *;
+
 .project {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+
+  @include card;
 
   &:hover {
-    transform: translateY(-6px);
     border-color: var(--orange);
-    box-shadow: 0 12px 24px var(--shadow-violet);
   }
 
   &__image {
@@ -39,6 +37,10 @@
     font-size: 20px;
     color: var(--title);
     white-space: nowrap;
+
+    @include mobile {
+      white-space: normal;
+    }
   }
 
   &__desc {

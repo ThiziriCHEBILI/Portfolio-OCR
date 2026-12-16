@@ -1,3 +1,5 @@
+@use "../../assets/styles/variables" as *;
+
 .header {
   position: sticky;
   top: 0;
@@ -8,13 +10,49 @@
   padding: 16px 40px;
   background: linear-gradient(90deg, var(--violet-deep), var(--violet));
 
-  a:focus-visible {
+  @include mobile {
+    padding: 12px 20px;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
     outline-color: var(--white);
   }
 
   &__logo img {
     display: block;
     border-radius: 50%;
+  }
+
+  &__menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 28px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+
+    @include mobile {
+      display: block;
+    }
+  }
+
+  &__nav {
+    @include mobile {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      background: linear-gradient(90deg, var(--violet-deep), var(--violet));
+
+      &.is-open {
+        display: block;
+      }
+    }
   }
 
   &__list {
@@ -24,17 +62,31 @@
     margin: 0;
     padding: 0;
 
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 24px 0;
+    }
+
     a {
       padding-bottom: 6px;
       color: var(--white);
       text-decoration: none;
       border-bottom: 3px solid transparent;
-      transition: color 0.3s, border-color 0.3s;
+      transition:
+        color 0.3s,
+        border-color 0.3s;
 
       &:hover {
         color: var(--orange-soft);
         border-bottom-color: var(--orange);
       }
     }
+  }
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
   }
 }

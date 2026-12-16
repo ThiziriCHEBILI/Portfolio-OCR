@@ -1,9 +1,12 @@
+@use "../../assets/styles/variables" as *;
+
 .hero {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 32px 96px;
   background: var(--bg-light);
+
+  @include section-padding;
 
   &__name {
     margin: 0;
@@ -11,6 +14,14 @@
     font-size: 72px;
     font-weight: 700;
     color: var(--title);
+
+    @include tablet {
+      font-size: 56px;
+    }
+
+    @include mobile {
+      font-size: 44px;
+    }
   }
 
   &__job {
@@ -22,6 +33,10 @@
     font-weight: 700;
     color: var(--violet);
     border-bottom: 4px solid var(--orange);
+
+    @include mobile {
+      font-size: 26px;
+    }
   }
 
   &__tagline {
@@ -30,15 +45,37 @@
     font-size: 18px;
     line-height: 1.6;
     color: var(--text-light);
+
+    @include mobile {
+      font-size: 16px;
+    }
   }
 
   &__buttons {
     display: flex;
     gap: 16px;
+
+    @include mobile {
+      gap: 12px;
+
+      .btn {
+        padding: 10px 14px;
+        font-size: 14px;
+      }
+    }
   }
 
   &__logo {
     clip-path: circle(44%);
     opacity: 0.35;
+
+    @include tablet {
+      width: 280px;
+      height: auto;
+    }
+
+    @include mobile {
+      display: none;
+    }
   }
 }

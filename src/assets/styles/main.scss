@@ -1,4 +1,4 @@
-@use "variables";
+@use "variables" as *;
 
 /* ===== Page ===== */
 html {
@@ -58,6 +58,11 @@ button:focus-visible {
   font-weight: 700;
   color: var(--title);
   border-bottom: 4px solid var(--orange);
+
+  @include mobile {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
 }
 
 .section-intro {
@@ -118,13 +123,5 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-}
-
-/* ===== Responsive : mobile ===== */
-@media (max-width: 768px) {
-  .section-title {
-    font-size: 28px;
-    margin-bottom: 40px;
   }
 }

@@ -1,6 +1,9 @@
+@use "../../assets/styles/variables" as *;
+
 .journey {
-  padding: 32px 96px;
   background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
+
+  @include section-padding;
 
   &__cv {
     display: flex;
@@ -14,6 +17,12 @@
     border-left: 4px solid var(--orange);
     border-radius: 12px;
     box-shadow: 0 8px 24px var(--shadow-violet);
+
+    @include mobile {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+    }
   }
 
   &__cv-text {
