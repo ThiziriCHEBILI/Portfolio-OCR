@@ -78,6 +78,42 @@ button:focus-visible {
   white-space: nowrap;
 }
 
+/* ===== Pages légales ===== */
+.legal {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  color: var(--text-light);
+  line-height: 1.6;
+
+  h2 {
+    margin: 32px 0 8px;
+    font-family: var(--font-title);
+    font-size: 20px;
+    color: var(--title);
+  }
+
+  a {
+    color: var(--violet);
+  }
+
+  &__back {
+    display: block;
+    width: fit-content;
+    margin-bottom: 32px;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    i {
+      margin-right: 8px;
+    }
+  }
+}
+
 /* ===== Réduire les animations ===== */
 @media (prefers-reduced-motion: reduce) {
   html {
