@@ -1,0 +1,77 @@
+.contact {
+  padding: 32px 96px;
+  background-color: var(--bg-light);
+
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 248px;
+    margin-top: 32px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 16px;
+    color: var(--text-light);
+
+    i {
+      width: 20px;
+      margin-right: 8px;
+      color: var(--violet);
+    }
+
+    a {
+      color: var(--text-light);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--violet);
+      }
+    }
+  }
+
+  &__subtitle {
+    margin: 0 0 16px;
+    font-family: var(--font-title);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--title);
+  }
+
+  &__socials {
+    display: flex;
+    gap: 16px;
+    margin: 0;
+  }
+
+  &__social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 64px;
+    height: 64px;
+    background-color: var(--white);
+    border: 1px solid var(--violet-border);
+    border-radius: 12px;
+    text-decoration: none;
+    transition:
+      transform 0.3s,
+      border-color 0.3s;
+
+    &:hover {
+      transform: translateY(-4px);
+      border-color: var(--violet);
+    }
+
+    i {
+      font-size: 28px;
+      color: var(--title);
+    }
+  }
+}

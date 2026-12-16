@@ -4,7 +4,7 @@ import About from "../../components/About/About";
 import Skills from "../../components/Skills/Skills";
 import Projects from "../../components/Projects/Projects";
 import Journey from "../../components/Journey/Journey";
-
+import Contact from "../../components/Contact/Contact";
 function Home() {
   const { data, error } = useFetch("/data/content.json");
 
@@ -27,6 +27,7 @@ function Home() {
       />
       <Projects intro={data.projectsIntro} projects={data.projects} />
       <Journey intro={data.journeyIntro} journey={data.journey} />
+      <Contact text={data.contactText} />
     </main>
   );
 }
