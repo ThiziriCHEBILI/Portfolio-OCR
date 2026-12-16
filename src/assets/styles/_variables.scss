@@ -1,23 +1,59 @@
 :root {
   /* Couleurs */
-  --violet: #6C4AB6;
-  --violet-dark: #563A94;
-  --violet-deep: #2E1F5E;
-  --violet-light: #F0EBFA;
-  --orange: #FF8C42;
-  --orange-text: #A64B12;
-  --orange-light: #FFF1E6;
-  --orange-soft: #FFD9BD;
-  --text: #2B2B2B;
-  --white: #FFFFFF;
-  --text-light: #5A6070;
-  --title: #1E2939;
-  --bg-light: #F8F9FB;
-  --border: #E5E7EB;
-  --violet-border: #D9CFF2;
+  --violet: #6c4ab6;
+  --violet-dark: #563a94;
+  --violet-deep: #2e1f5e;
+  --violet-light: #f0ebfa;
+  --orange: #ff8c42;
+  --orange-text: #a64b12;
+  --orange-light: #fff1e6;
+  --orange-soft: #ffd9bd;
+  --text: #2b2b2b;
+  --white: #ffffff;
+  --text-light: #5a6070;
+  --title: #1e2939;
+  --bg-light: #f8f9fb;
+  --border: #e5e7eb;
+  --violet-border: #d9cff2;
   --shadow-violet: rgba(108, 74, 182, 0.15);
 
   /* Polices */
   --font-title: "Poppins", sans-serif;
   --font-text: "Inter", sans-serif;
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin section-padding {
+  padding: 32px 96px;
+
+  @include tablet {
+    padding: 32px 40px;
+  }
+
+  @include mobile {
+    padding: 32px 20px;
+  }
+}
+
+@mixin card($lift: -6px) {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+
+  &:hover {
+    transform: translateY($lift);
+    box-shadow: 0 12px 24px var(--shadow-violet);
+  }
 }

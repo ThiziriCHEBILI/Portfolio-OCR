@@ -1,24 +1,28 @@
+@use "../../assets/styles/variables" as *;
+
 .skills {
-  padding: 32px 96px;
   background: var(--bg-light);
+
+  @include section-padding;
 
   &__grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
   }
 
   &__card {
     padding: 24px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    transition: transform 0.3s, box-shadow 0.3s;
 
-    &:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 24px var(--shadow-violet);
-    }
+    @include card(-4px);
   }
 
   &__title {
@@ -57,6 +61,14 @@
   margin: 48px 0 0;
   padding: 0;
   list-style: none;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include mobile {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
 }
 
 .practice {
@@ -67,15 +79,11 @@
   align-items: center;
   column-gap: 12px;
   padding: 24px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+
+  @include card;
 
   &:hover {
-    transform: translateY(-6px);
     border-color: var(--orange);
-    box-shadow: 0 12px 24px var(--shadow-violet);
   }
 
   &__icon {

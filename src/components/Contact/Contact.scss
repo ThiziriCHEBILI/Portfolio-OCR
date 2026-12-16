@@ -1,12 +1,24 @@
+@use "../../assets/styles/variables" as *;
+
 .contact {
-  padding: 32px 96px;
   background-color: var(--bg-light);
+
+  @include section-padding;
 
   &__content {
     display: flex;
     align-items: center;
     gap: 248px;
     margin-top: 32px;
+
+    @include tablet {
+      gap: 80px;
+    }
+
+    @include mobile {
+      flex-wrap: wrap;
+      gap: 24px 80px;
+    }
   }
 
   &__list {
