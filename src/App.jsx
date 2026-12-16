@@ -1,5 +1,11 @@
+import Header from "./components/Header/Header";
+
 function App() {
-  return <h1>Portfolio en React</h1>;
+  return (
+    <>
+      <Header />
+    </>
+  );
 }
 
 export default App;

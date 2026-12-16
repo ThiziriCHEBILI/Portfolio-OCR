@@ -1,0 +1,86 @@
+@use "variables";
+
+/* ===== Page ===== */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  color: var(--text);
+}
+
+/* ===== Boutons ===== */
+.btn {
+  padding: 12px 20px;
+  border: 2px solid var(--violet);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn--primary {
+  background: var(--violet);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background: var(--violet-dark);
+  border-color: var(--violet-dark);
+}
+
+.btn--secondary {
+  background: var(--white);
+  color: var(--violet);
+}
+
+.btn--secondary:hover {
+  background: var(--violet-light);
+}
+
+/* ===== Focus clavier ===== */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 3px;
+}
+
+/* ===== Titres de section ===== */
+.section-title {
+  display: inline-block;
+  margin: 0 0 48px;
+  padding-bottom: 8px;
+  font-family: var(--font-title);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--title);
+  border-bottom: 4px solid var(--orange);
+}
+
+/* ===== Texte caché pour lecteurs d'écran ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ===== Réduire les animations ===== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ===== Responsive : mobile ===== */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+}
