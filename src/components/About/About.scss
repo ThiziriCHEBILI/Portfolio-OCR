@@ -1,0 +1,36 @@
+.about {
+  padding: 32px 96px;
+  background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
+
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+  }
+
+  &__photo img {
+    display: block;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0 var(--violet-border);
+    outline: 2px solid transparent;
+    outline-offset: 6px;
+    transition: transform 0.4s, box-shadow 0.4s, outline-color 0.4s;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(108, 74, 182, 0.3);
+      outline-color: var(--orange);
+    }
+  }
+
+  &__text {
+    max-width: 640px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-light);
+
+    strong {
+      color: var(--violet);
+    }
+  }
+}
