@@ -1,0 +1,184 @@
+{
+  "profile": {
+    "name": "Thiziri SAHEL",
+    "job": "Développeuse Web",
+    "tagline": "Je conçois des sites web clairs, accessibles et responsives, construits avec rigueur et un vrai souci du détail."
+  },
+  "about": [
+    "**Passionnée par la programmation**, j'aime voir une idée prendre vie à l'écran, ligne de code après ligne de code. Aujourd'hui, je mets cette passion au service du **web** : je crée des sites **clairs, rapides et accessibles**, pensés pour offrir la meilleure expérience à chaque visiteur.",
+    "J'ai découvert la programmation pendant mon **parcours universitaire en automatique**, conclu par un **Master 2 en automatique industrielle**. Je me suis ensuite formée au métier de **Développeur Web et Web Mobile** au sein du **GRETA du Limousin**, en partenariat avec **OpenClassrooms**.",
+    "Mes expériences d'**assistante administrative**, puis de **cofondatrice** et **gérante** d'une école privée, où j'enseignais la **physique-chimie**, m'ont apporté un vrai sens de l'**organisation**, de la **communication** et de la **rigueur** : des qualités que je retrouve dans chaque projet.",
+    "**Curieuse de nature**, je continue à me former en autonomie pour suivre les évolutions du web et enrichir mes compétences au quotidien."
+  ],
+
+  "skillsIntro": "De la conception d'interfaces modernes à la mise en place d'architectures serveur et de bases de données, je travaille sur l'ensemble de la chaîne technique pour donner vie à des sites et applications web complets.",
+
+  "skills": [
+    {
+      "title": "Front-end",
+      "items": [
+        { "name": "HTML5", "icon": "html5/html5-original" },
+        { "name": "CSS3", "icon": "css3/css3-original" },
+        { "name": "Sass / SCSS", "icon": "sass/sass-original" },
+        { "name": "JavaScript", "icon": "javascript/javascript-original" },
+        { "name": "React", "icon": "react/react-original" },
+        { "name": "TypeScript", "icon": "typescript/typescript-original" },
+        { "name": "Vite", "icon": "vitejs/vitejs-original" }
+      ]
+    },
+    {
+      "title": "Back-end",
+      "items": [
+        { "name": "Node.js", "icon": "nodejs/nodejs-original" },
+        { "name": "Express", "icon": "express/express-original" },
+        { "name": "PHP", "icon": "php/php-original" },
+        { "name": "Symfony", "icon": "symfony/symfony-original" },
+        { "name": "API REST" },
+        { "name": "Authentification JWT" }
+      ]
+    },
+    {
+      "title": "Bases de données",
+      "items": [
+        { "name": "MongoDB (NoSQL)", "icon": "mongodb/mongodb-original" },
+        { "name": "Mongoose", "icon": "mongoose/mongoose-original" },
+        { "name": "MongoDB Atlas", "icon": "mongodb/mongodb-original" },
+        { "name": "MySQL", "icon": "mysql/mysql-original" },
+        { "name": "Doctrine" }
+      ]
+    },
+    {
+      "title": "Outils",
+      "items": [
+        { "name": "Git / GitHub", "icon": "git/git-original" },
+        { "name": "Docker", "icon": "docker/docker-original" },
+        { "name": "Figma", "icon": "figma/figma-original" },
+        { "name": "VS Code", "icon": "vscode/vscode-original" },
+        { "name": "Notion", "icon": "notion/notion-original" },
+        { "name": "Postman", "icon": "postman/postman-original" },
+        { "name": "MySQL Workbench", "icon": "mysql/mysql-original" },
+        { "name": "ESLint", "icon": "eslint/eslint-original" }
+      ]
+    }
+  ],
+
+  "practices": [
+    {
+      "icon": "code",
+      "title": "Bonnes pratiques",
+      "text": "Architecture modulaire, code propre, structuré et commenté, versionné avec Git."
+    },
+    {
+      "icon": "accessibility",
+      "title": "Accessibilité",
+      "text": "Conception conforme aux standards d'accessibilité pour un web ouvert à tous."
+    },
+    {
+      "icon": "search",
+      "title": "SEO",
+      "text": "Structure sémantique, balises meta et optimisation technique pour maximiser la visibilité sur les moteurs de recherche."
+    },
+    {
+      "icon": "zap",
+      "title": "Performances",
+      "text": "Des pages légères et rapides pour garantir une expérience fluide sur mobile comme sur ordinateur."
+    }
+  ],
+
+  "projectsIntro": "Une sélection de projets concrets qui témoignent de mon approche technique, de mon souci du détail et de ma recherche de performance.",
+
+  "projects": [
+    {
+      "name": "NOVA",
+      "desc": "Plateforme de streaming : catalogue de films, séries et dessins animés, compte utilisateur, « Ma Liste » et reprise de lecture.",
+      "techs": ["React", "TypeScript", "Symfony", "MySQL"],
+      "image": "assets/images/projects/nova.webp",
+      "type": "Personnel",
+      "github": "https://github.com/ThiziriCHEBILI/projetStage"
+    },
+    {
+      "name": "Kasa",
+      "desc": "Application de location immobilière : pages responsive, routes dynamiques pour chaque logement et composants réutilisables.",
+      "techs": ["React", "React Router", "Sass"],
+      "image": "assets/images/projects/kasa.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/ProjetKasa"
+    },
+    {
+      "name": "Sophie Bluel",
+      "desc": "Portfolio d'architecte dynamique : galerie filtrée, connexion et gestion des photos via une API.",
+      "techs": ["JavaScript", "API REST", "HTML", "CSS"],
+      "image": "assets/images/projects/sophie.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/ProjetSophieBluel"
+    },
+    {
+      "name": "Booki",
+      "desc": "Intégration fidèle et responsive de la page d'accueil d'une agence de voyage, offrant une navigation fluide sur ordinateur, tablette et mobile.",
+      "techs": ["HTML", "CSS", "Figma"],
+      "image": "assets/images/projects/booki.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/projetbooki"
+    },
+    {
+      "name": "Nina Carducci",
+      "desc": "Audit, débogage et optimisation du site d'une photographe : performances de chargement, référencement naturel (SEO) et accessibilité.",
+      "techs": ["Lighthouse", "WAVE", "Schema.org", "DevTools"],
+      "image": "assets/images/projects/nina.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/Nina-Carducci-Dev"
+    },
+    {
+      "name": "Mon Vieux Grimoire",
+      "desc": "Back-end sécurisé d'un site de notation de livres : comptes utilisateurs, calcul des notes moyennes et optimisation automatique des images.",
+      "techs": ["Node.js", "Express", "MongoDB", "JWT"],
+      "image": "assets/images/projects/grimoire.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/mon-vieux-grimoire-backend"
+    },
+    {
+      "name": "Menu Maker",
+      "desc": "Gestion de projet d'une plateforme de menus pour restaurateurs : spécifications techniques, veille technologique et organisation agile.",
+      "techs": ["Notion", "Figma", "Feedly", "Agile"],
+      "image": "assets/images/projects/menu-maker.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/menu-maker-gestion-de-projet"
+    }
+  ],
+
+  "journeyIntro": "De l'automatique industrielle à l'entrepreneuriat, jusqu'au développement web : chaque étape a renforcé mon sens de l'analyse et mon adaptabilité.",
+
+  "journey": [
+    {
+      "date": "2026",
+      "title": "Titre Professionnel Développeur Web et Web Mobile",
+      "place": "GRETA du Limousin, en partenariat avec OpenClassrooms",
+      "text": "Réalisation de projets web complets, de la maquette responsive jusqu'à la création d'API sécurisées et l'optimisation des performances."
+    },
+    {
+      "date": "2021 – 2024",
+      "title": "Cofondatrice et gérante d'une école privée · Enseignante en physique-chimie",
+      "place": "Le Château du Savoir, Algérie",
+      "text": "Gestion globale de la structure, management d'équipe, planification et transmission pédagogique de concepts techniques."
+    },
+    {
+      "date": "2019 – 2021",
+      "title": "Assistante administrative",
+      "place": "Maatkas School, Algérie",
+      "text": "Structuration du suivi administratif, gestion des outils numériques et coordination des échanges internes et externes."
+    },
+    {
+      "date": "2019",
+      "title": "Master 2 Automatique industrielle",
+      "place": "Université Mouloud Mammeri, Algérie",
+      "text": "Projet de fin d'études : développement d'un système de tri automatisé piloté par microcontrôleur."
+    },
+    {
+      "date": "2017",
+      "title": "Licence Génie électrique et informatique",
+      "place": "Université Mouloud Mammeri, Algérie",
+      "text": "Bases solides en programmation, logique informatique et systèmes électroniques."
+    }
+  ],
+  "contactText": "Je suis disponible pour un CDI, un CDD ou des missions en tant que développeuse web. Je suis aussi ouverte aux collaborations avec d'autres développeurs pour créer des projets ensemble."
+}
