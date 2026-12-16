@@ -1,6 +1,7 @@
 import useFetch from "../../hooks/useFetch";
 import Hero from "../../components/Hero/Hero";
 import About from "../../components/About/About";
+import Skills from "../../components/Skills/Skills";
 
 function Home() {
   const { data, error } = useFetch("/data/content.json");
@@ -17,6 +18,11 @@ function Home() {
     <main>
       <Hero profile={data.profile} />
       <About about={data.about} />
+      <Skills
+        intro={data.skillsIntro}
+        skills={data.skills}
+        practices={data.practices}
+      />
     </main>
   );
 }

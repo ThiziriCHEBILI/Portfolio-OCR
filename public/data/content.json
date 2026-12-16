@@ -17,22 +17,22 @@
     {
       "title": "Front-end",
       "items": [
-        { "name": "HTML5", "icon": "html5/html5-original" },
-        { "name": "CSS3", "icon": "css3/css3-original" },
-        { "name": "Sass / SCSS", "icon": "sass/sass-original" },
-        { "name": "JavaScript", "icon": "javascript/javascript-original" },
-        { "name": "React", "icon": "react/react-original" },
-        { "name": "TypeScript", "icon": "typescript/typescript-original" },
-        { "name": "Vite", "icon": "vitejs/vitejs-original" }
+        { "name": "HTML5", "icon": "/icons/html5.svg" },
+        { "name": "CSS3", "icon": "/icons/css3.svg" },
+        { "name": "Sass / SCSS", "icon": "/icons/sass.svg" },
+        { "name": "JavaScript", "icon": "/icons/javascript.svg" },
+        { "name": "React", "icon": "/icons/react.svg" },
+        { "name": "TypeScript", "icon": "/icons/typescript.svg" },
+        { "name": "Vite", "icon": "/icons/vitejs.svg" }
       ]
     },
     {
       "title": "Back-end",
       "items": [
-        { "name": "Node.js", "icon": "nodejs/nodejs-original" },
-        { "name": "Express", "icon": "express/express-original" },
-        { "name": "PHP", "icon": "php/php-original" },
-        { "name": "Symfony", "icon": "symfony/symfony-original" },
+        { "name": "Node.js", "icon": "/icons/nodejs.svg" },
+        { "name": "Express", "icon": "/icons/express.svg" },
+        { "name": "PHP", "icon": "/icons/php.svg" },
+        { "name": "Symfony", "icon": "/icons/symfony.svg" },
         { "name": "API REST" },
         { "name": "Authentification JWT" }
       ]
@@ -40,46 +40,46 @@
     {
       "title": "Bases de données",
       "items": [
-        { "name": "MongoDB (NoSQL)", "icon": "mongodb/mongodb-original" },
-        { "name": "Mongoose", "icon": "mongoose/mongoose-original" },
-        { "name": "MongoDB Atlas", "icon": "mongodb/mongodb-original" },
-        { "name": "MySQL", "icon": "mysql/mysql-original" },
+        { "name": "MongoDB (NoSQL)", "icon": "/icons/mongodb.svg" },
+        { "name": "Mongoose", "icon": "/icons/mongoose.svg" },
+        { "name": "MongoDB Atlas", "icon": "/icons/mongodb.svg" },
+        { "name": "MySQL", "icon": "/icons/mysql.svg" },
         { "name": "Doctrine" }
       ]
     },
     {
       "title": "Outils",
       "items": [
-        { "name": "Git / GitHub", "icon": "git/git-original" },
-        { "name": "Docker", "icon": "docker/docker-original" },
-        { "name": "Figma", "icon": "figma/figma-original" },
-        { "name": "VS Code", "icon": "vscode/vscode-original" },
-        { "name": "Notion", "icon": "notion/notion-original" },
-        { "name": "Postman", "icon": "postman/postman-original" },
-        { "name": "MySQL Workbench", "icon": "mysql/mysql-original" },
-        { "name": "ESLint", "icon": "eslint/eslint-original" }
+        { "name": "Git / GitHub", "icon": "/icons/git.svg" },
+        { "name": "Docker", "icon": "/icons/docker.svg" },
+        { "name": "Figma", "icon": "/icons/figma.svg" },
+        { "name": "VS Code", "icon": "/icons/vscode.svg" },
+        { "name": "Notion", "icon": "/icons/notion.svg" },
+        { "name": "Postman", "icon": "/icons/postman.svg" },
+        { "name": "MySQL Workbench", "icon": "/icons/mysql.svg" },
+        { "name": "ESLint", "icon": "/icons/eslint.svg" }
       ]
     }
   ],
 
   "practices": [
     {
-      "icon": "code",
+      "icon": "fa-code",
       "title": "Bonnes pratiques",
       "text": "Architecture modulaire, code propre, structuré et commenté, versionné avec Git."
     },
     {
-      "icon": "accessibility",
+      "icon": "fa-universal-access",
       "title": "Accessibilité",
       "text": "Conception conforme aux standards d'accessibilité pour un web ouvert à tous."
     },
     {
-      "icon": "search",
+      "icon": "fa-magnifying-glass",
       "title": "SEO",
       "text": "Structure sémantique, balises meta et optimisation technique pour maximiser la visibilité sur les moteurs de recherche."
     },
     {
-      "icon": "zap",
+      "icon": "fa-bolt",
       "title": "Performances",
       "text": "Des pages légères et rapides pour garantir une expérience fluide sur mobile comme sur ordinateur."
     }
